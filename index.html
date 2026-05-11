@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Xiaobu Learning Studio Canva Apps</title>
+  <meta name="description" content="Terms, privacy policy, and support links for Canva apps developed by Xiaobu Learning Studio." />
+  <style>
+:root {
+  --bg: #f7f8fb;
+  --card: #ffffff;
+  --text: #172033;
+  --muted: #5f6b7a;
+  --line: #e6e9ef;
+  --accent: #7c3aed;
+  --accent-2: #00b894;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 10% 10%, rgba(124,58,237,0.10), transparent 26%),
+    radial-gradient(circle at 90% 20%, rgba(0,184,148,0.10), transparent 24%),
+    var(--bg);
+  line-height: 1.7;
+}
+.site-header {
+  border-bottom: 1px solid var(--line);
+  background: rgba(255,255,255,0.84);
+  backdrop-filter: blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.nav {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+.brand {
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  color: var(--text);
+}
+.nav-links {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 14px;
+}
+.nav-links a:hover { color: var(--accent); }
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 56px 24px 72px;
+}
+.hero { margin-bottom: 28px; }
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(124,58,237,0.10);
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+h1 {
+  font-size: clamp(34px, 5vw, 56px);
+  line-height: 1.08;
+  margin: 0 0 16px;
+  letter-spacing: -0.035em;
+}
+h2 { font-size: 22px; margin: 32px 0 10px; }
+p, li { color: var(--muted); font-size: 16px; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 28px;
+  box-shadow: 0 18px 50px rgba(23,32,51,0.08);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+}
+.link-card {
+  display: block;
+  padding: 22px;
+  border-radius: 18px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  text-decoration: none;
+  color: var(--text);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.link-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(23,32,51,0.10);
+}
+.link-card strong { display: block; margin-bottom: 8px; font-size: 17px; }
+.link-card span { color: var(--muted); font-size: 14px; }
+.notice {
+  padding: 16px 18px;
+  border-radius: 16px;
+  background: rgba(0,184,148,0.10);
+  border: 1px solid rgba(0,184,148,0.20);
+  color: #146c57;
+  margin: 22px 0;
+}
+.footer {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 28px 24px 44px;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+a { color: var(--accent); }
+@media (max-width: 720px) {
+  .nav { align-items: flex-start; flex-direction: column; }
+  .grid { grid-template-columns: 1fr; }
+  main { padding-top: 36px; }
+}
+</style>
+</head>
+<body>
+  
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="/">Xiaobu Learning Studio Canva Apps</a>
+    <div class="nav-links">
+      <a href="/terms">Terms</a>
+      <a href="/privacy-policy">Privacy Policy</a>
+      <a href="/contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">Canva app support</div>
+      <h1>Support pages for Xiaobu Learning Studio Canva apps</h1>
+      <p>
+        This site provides terms, privacy information, and support contact details for Canva apps developed by Xiaobu Learning Studio, including Sticker Helper and future apps unless otherwise stated.
+      </p>
+    </section>
+
+    <section class="grid">
+      <a class="link-card" href="/terms">
+        <strong>Terms of Use</strong>
+        <span>Read the terms for using our Canva apps.</span>
+      </a>
+      <a class="link-card" href="/privacy-policy">
+        <strong>Privacy Policy</strong>
+        <span>Learn how our Canva apps handle data.</span>
+      </a>
+      <a class="link-card" href="/contact">
+        <strong>Support Contact</strong>
+        <span>Get help or report an issue.</span>
+      </a>
+    </section>
+  </main>
+  
+<footer class="footer">
+  © 2026 Xiaobu Learning Studio. Canva is a trademark of Canva Pty Ltd. LINE is a trademark of LY Corporation. This site is not affiliated with Canva or LINE.
+</footer>
+
+</body>
+</html>
